@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://provenancelda.eu/sitemap.xml
+Sitemap: https://theprovenance.eu/sitemap.xml
